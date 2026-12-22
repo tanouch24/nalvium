@@ -7,7 +7,6 @@ import { assertLocalPageQuality, franceCities, getFranceCity, preRenderedCitySlu
 import { metroCities, metroProblems, type MetroCity } from '../../metropole-data';
 
 export const dynamicParams = true;
-export const revalidate = 3600;
 
 export function generateStaticParams() { return preRenderedCitySlugs().map(city => ({ city })); }
 
